@@ -156,3 +156,5 @@ All forwarded ports and local bridge sockets bind exclusively to loopback (`127.
 ## License
 
 MIT License. See [LICENSE](LICENSE).
+
+Additional license: [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE-MITNC) ([source](https://github.com/the-shop/mitnc)).
